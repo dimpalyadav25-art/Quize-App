@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Quiz Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-blur"></div>
+    <div class="container">
+        <div class="quiz-card" id="quiz-card">
+            <div class="header">
+                <span class="progress-text" id="progress-text">Question 1 of 10</span>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+            </div>
+            
+            <div class="question-container">
+                <h1 id="question">Loading questions...</h1>
+            </div>
+
+            <div class="options-grid" id="options-grid">
+            </div>
+
+            <div class="footer">
+                <div class="score-badge">
+                    Score: <span id="score">0</span>
+                </div>
+                <button id="next-btn" class="next-btn hidden">Next Question</button>
+            </div>
+        </div>
+
+        <div class="result-card hidden" id="result-card">
+            <h2>Quiz Completed!</h2>
+            <div class="final-score">
+                <span id="final-score-val">0</span> / <span id="total-questions">10</span>
+            </div>
+            <p id="feedback-msg">Great effort!</p>
+            <button onclick="location.reload()" class="restart-btn">Play Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
